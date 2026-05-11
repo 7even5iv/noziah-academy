@@ -78,7 +78,7 @@ export default function Uniforms() {
                                     src={item.img}
                                     alt={item.title}
                                     fill
-                                    className="object-cover transition-all duration-[1.5s] ease-out group-hover:scale-110 grayscale group-hover:grayscale-0"
+                                    className="object-cover transition-all duration-[1.5s] ease-out group-hover:scale-110 md:grayscale md:group-hover:grayscale-0"
                                 />
 
                                 {/* Overlay Graduel */}
