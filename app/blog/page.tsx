@@ -100,7 +100,7 @@ export default function BlogPage() {
                                 <img
                                     src={post.image}
                                     alt={post.title}
-                                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"
+                                    className="w-full h-full object-cover md:grayscale md:group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"
                                 />
                                 <div className="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-all duration-500" />
                                 <div className="absolute top-3 sm:top-4 left-3 sm:left-4">

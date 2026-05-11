@@ -188,8 +188,7 @@ export default function BlogPost({ params }: BlogPostPageProps) {
                 <div className="my-8 sm:my-10 md:my-12 aspect-video overflow-hidden rounded-xl border border-yellow-500/10">
                     <img
                         src={post.image}
-                        className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
-                        alt={post.title}
+                        className="w-full h-full object-cover md:grayscale md:group-hover:grayscale-0 transition-all duration-700"
                     />
                 </div>
 

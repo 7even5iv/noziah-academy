@@ -52,7 +52,7 @@ export default function AboutPage() {
                     <img
                         src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=2070"
                         alt="Prestige Africain"
-                        className="w-full h-full object-cover opacity-30 grayscale"
+                        className="w-full h-full object-cover opacity-50 md:grayscale-[30%]"
                     />
                     <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/40 to-black" />
                     {/* Effet de lumière dorée */}
@@ -105,7 +105,7 @@ export default function AboutPage() {
                             <img
                                 src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2070"
                                 alt="Nelly Nguelet - Fondatrice NOZIAH Academy"
-                                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 rounded-lg"
+                                className="w-full h-full object-cover md:grayscale md:hover:grayscale-0 transition-all duration-700 rounded-lg"
                             />
                         </div>
                         <div className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 bg-gradient-to-r from-yellow-500 to-yellow-600 p-4 sm:p-6 md:p-8 text-black shadow-xl hidden md:block rounded-xl">

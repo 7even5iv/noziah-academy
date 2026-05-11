@@ -175,7 +175,7 @@ export default function EvenementsPage() {
                                 <div className="aspect-[16/9] overflow-hidden">
                                     <img
                                         src={event.image}
-                                        className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"
+                                        className="w-full h-full object-cover md:grayscale md:group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"
                                         alt={event.title}
                                     />
                                     <div className="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-all duration-500" />

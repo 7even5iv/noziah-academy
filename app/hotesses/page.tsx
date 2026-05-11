@@ -103,13 +103,13 @@ export default function HotessesPage() {
 
     const fadeInUp = {
         hidden: { opacity: 0, y: 30 },
-        visible: {
-            opacity: 1,
-            y: 0,
-            transition: {
-                duration: 0.6,
+        visible: { 
+            opacity: 1, 
+            y: 0, 
+            transition: { 
+                duration: 0.6, 
                 ease: "easeOut" as const
-            }
+            } 
         }
     };
 
@@ -126,13 +126,13 @@ export default function HotessesPage() {
 
     const cardVariants = {
         hidden: { opacity: 0, y: 50 },
-        visible: {
-            opacity: 1,
-            y: 0,
-            transition: {
-                duration: 0.6,
+        visible: { 
+            opacity: 1, 
+            y: 0, 
+            transition: { 
+                duration: 0.6, 
                 ease: "easeOut" as const
-            }
+            } 
         }
     };
 
@@ -204,8 +204,8 @@ export default function HotessesPage() {
                                 key={cat.id}
                                 onClick={() => setFilter(cat.id)}
                                 className={`px-3 sm:px-4 md:px-5 py-1.5 sm:py-2 rounded-full transition-all duration-300 flex items-center gap-1.5 sm:gap-2 text-[10px] sm:text-xs ${filter === cat.id
-                                    ? 'bg-gradient-to-r from-yellow-500 to-yellow-600 text-black shadow-gold'
-                                    : 'bg-transparent border border-yellow-500/30 text-gray-400 hover:border-yellow-500 hover:text-yellow-500'
+                                        ? 'bg-gradient-to-r from-yellow-500 to-yellow-600 text-black shadow-gold'
+                                        : 'bg-transparent border border-yellow-500/30 text-gray-400 hover:border-yellow-500 hover:text-yellow-500'
                                     }`}
                             >
                                 <Icon className="text-[10px] sm:text-xs" />
@@ -238,7 +238,7 @@ export default function HotessesPage() {
                                 <img
                                     src={talent.image}
                                     alt={talent.name}
-                                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110"
+                                   className="w-full h-full object-cover md:grayscale md:group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500" />
 

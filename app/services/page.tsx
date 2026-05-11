@@ -135,7 +135,7 @@ export default function Services() {
                         <div className="relative mt-8 md:mt-0">
                             <img
                                 src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=2070"
-                                className="w-full h-[350px] sm:h-[400px] md:h-[500px] object-cover rounded-xl shadow-2xl grayscale hover:grayscale-0 transition-all duration-700"
+                                className="w-full h-[350px] sm:h-[400px] md:h-[500px] object-cover rounded-xl shadow-2xl md:grayscale md:hover:grayscale-0 transition-all duration-700"
                                 alt="Formation Corporate Noziah"
                             />
                             {/* Badge flottant */}
